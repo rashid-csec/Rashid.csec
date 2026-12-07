@@ -7,7 +7,7 @@ This project serves as a showcase for technical proficiency and completed securi
 ## 🚀 Live Demo
 
 The website is currently deployed and live at:
-[rashid-csec.vercel.app](https://rashid7csec.vercel.app/)
+[rashid7csec.vercel.app](https://rashid7csec.vercel.app/)
 
 ## ✨ Key Features
 
